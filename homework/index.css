@@ -1,0 +1,167 @@
+       * {
+           box-sizing: border-box;
+           margin: 0px;
+           padding: 0px;
+           /* 마진은 알겠는데 패딩은 왜? */
+           /* 언더바랑 그냥 바랑 뭔차이  */
+           /* __이거는 무슨뜻 */
+    
+           
+       }
+
+       .가장큰배경 {
+           width: 1920px;
+           height: 1208px;
+           background-image: url(./assets/images/bg1.png);
+       }
+
+       .헤더 {
+           width: 1920px;
+           height: 80px;
+           display: flex;
+       }
+
+       .헤더__왼쪽 {
+           width: 480px;
+           height: 80px;
+           display: flex;
+           justify-content: flex-end;
+           align-items: center;
+           gap: 16px;
+           padding-right: 16px;
+       }
+
+       .헤더__오른쪽 {
+           width: 1440px;
+           height: 80px;
+           display: flex;
+           font-display: row;
+           justify-content: space-between;
+           align-items: center;
+           padding-right: 80px;
+       }
+       .헤더__오른쪽__프로필설정{
+        width: 163px;
+        height: 48px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+       }
+
+       .바디 {
+           width: 1920px;
+           height: 1048px;
+           display: flex;
+       }
+
+       .바디__사이드바왼쪽 {
+           width: 80px;
+           height: 1048px;
+
+       }
+
+       .바디__메인 {
+           width: 1760px;
+           height: 1048px;
+           background-image: url("./assets/images/bg2.png");
+           display: flex;
+       }
+
+       .바디__메인__메뉴 {
+           width: 400px;
+           height: 1048px;
+           background-color: yellow;
+       }
+
+       .바디__메인__회원가입 {
+           width: 680px;
+           height: 1048px;
+           background-color: skyblue;
+           display: flex;
+           flex-direction: column;
+           padding-right: 60px;
+           padding-left: 60px;
+           padding-top: 40px;
+           
+       }
+       .바디__메인__회원가입__제목 {
+        display:flex;
+        flex-direction: column;
+        background-color: #fff;
+        text-align: center;
+        margin-bottom: 40px;
+       }
+       .바디__메인__회원가입__제목 > h1 {
+        
+        background-color: rebeccapurple;
+       }
+
+       .바디__메인__회원가입__폼{
+        display: flex;
+        flex-direction: column;
+       }
+       
+       .바디__메인__회원가입__폼 > div{
+        display: flex;
+        justify-content: space-between;
+       
+       }
+
+        input[type="text"],
+        input[type="email"],
+        input[type="password"],
+        input[type="tel"],
+        textarea {
+        padding: 12px;
+        margin-bottom: 15px;
+        border: 1px solid #ccc;
+        border-radius: 8px;
+        font-size: 16px;
+        width: 200px;
+      }
+    .인증하는곳{
+        display: flex;
+        flex-direction: column;
+        background-color: beige;
+        align-items: end;
+    }
+    .인증하는곳 > div{
+        background-color: firebrick;
+    }
+    .인증하는곳 > div > button {
+        background-color: yellow;
+    }
+    .성별체크{
+        display: flex;
+        background-color: beige;
+        
+    }   
+    .성별체크 >div {
+        background-color: yellow;
+        width: 200px;
+    }
+    .동의체크{
+        display: flex;
+        justify-content: center;
+        background-color: tomato;
+        padding-left: 50px;
+        padding-right: 50px;
+    }
+       .바디__메인__사진 {
+           width: 680px;
+           height: 1048px;
+           background-image: url("./assets/images/picture.png");
+       }
+
+       .바디__사이드바오른쪽 {
+           width: 80px;
+           height: 1048px;
+
+       }
+
+       .푸터 {
+           width: 1920px;
+           height: 80px;
+
+       }
+      

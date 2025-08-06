@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <title>기초 css 실습</title>
+    <style>
+        *{
+            box-sizing: border-box;
+        }
+        #yellow-box{
+            background: yellow;
+            width: 200px;
+            height: 200px;
+            
+            border: 20px solid blue;
+            display: flex;
+            flex-direction: column;
+            justify-content: end;
+        }
+        .pink-box{
+            background: pink;
+            width: 200px;
+            height: 200px;
+            
+        }
+        button { 
+            color: blue;
+            margin: 10px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div id="yellow-box">아이디</div>
+    <div class="pink-box">클래스</div>
+    <button>버튼1</button>
+    <button>버튼2</button>
+    <button>버튼3</button>
+</body>
+</html>

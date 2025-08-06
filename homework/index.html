@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="ko">
+
+<head>
+    <title>슬랙 클론 코딩</title>
+    <link rel="stylesheet" href="./index.css" />
+</head>
+
+<body>
+    <div class="가장큰배경">
+        <div class="헤더">
+            <div class="헤더__왼쪽">
+                <img src="./assets/icons/arrow_left.png" width="32px" height="32px" />
+                <img src="./assets/icons/arrow_right.png" width="32px" height="32px" />
+                <img src="./assets/icons/time.png" width="32px" height="32px" />
+            </div>
+            <div class="헤더__오른쪽">
+                <img src="./assets/images/searchbar.png" width="920px" height="48px" />
+                <div class="헤더__오른쪽__프로필설정">
+                    <img src="./assets/icons/badge.png" width="111px" height="48px" />
+                    <img src="./assets/icons/help.png" width="32px" height="32px" />
+                </div>
+            </div>
+        </div>
+        <div class="바디">
+            <div class="바디__사이드바왼쪽"></div>
+            <div class="바디__메인">
+                <div class="바디__메인__메뉴">
+
+                </div>
+                <div class="바디__메인__회원가입">
+
+                    <div class="바디__메인__회원가입__제목">
+                        <h1>코드캠프에 가입하고</h1>
+                        <h1>개발자로 커리어 점프하세요</h1>
+                    </div>
+                    <div class="바디__메인__회원가입__폼">
+                        <div>
+                            <div>
+                                <span>이름</span>
+                            </div>
+                            <input type="text" placeholder="이름을 입력해주세요" />
+                        </div>
+
+                        <div>
+                            <div>
+                                <span>이메일</span>
+                            </div>
+                            <input type="email" placeholder="네이버,구글.한메일,카카오 계정만입력" />
+                        </div>
+                        <div>
+                            <div>
+                                <span>비밀번호</span>
+                            </div>
+                            <input type="password" placeholder="비밀번호를 입력해주세요" />
+                        </div>
+                        <div>
+                            <div>
+                                <span>비밀번호확인</span>
+                            </div>
+                            <input type="password" placeholder="비밀번호를 한번 더 입력해주세요" />
+                        </div>
+                        <div>
+                            <div>
+                                <span>전화번호</span>
+                            </div>
+                            <input type="tel" placeholder="010으로 시작, '-'를 꼭 입력해주세요" />
+                        </div>
+                        <div class="인증하는곳">
+                            <div id="인증번호요청">
+                                <span>000000</span>
+                                <button id="버튼" onclick="인증번호요청기능()">인증번호요청하기</button>
+                            </div>
+                            <div id="남은시간보여주는곳">
+                                <span>3:00</span>
+                                <button>인증하기</button>
+                            </div>
+
+                        </div>
+                        <div>
+                            <div>
+                                <span>자기소개</span> 
+                            </div>
+                            <textarea name="" id="" placeholder="자기소개를 입력해주세요"></textarea>
+                        </div>
+                        <div class="성별체크">
+                            <div>
+                                <span>성별</span>
+                            </div>
+                            <div>
+                                <input type="radio" name="그룹" id="">남성
+                                <input type="radio" name="그룹" id="">여성
+                            </div>
+                        </div>
+                        <div class="동의체크">
+                            <input type="checkbox" name="" id="">
+                            <span>집에는 씻으러만 가는데 동의합니다</span>
+                            <button>가입</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="바디__메인__사진">
+                </div>
+            </div>
+            <div class="바디__사이드바오른쪽"></div>
+        </div>
+        <div class="푸터">
+
+        </div>
+
+    </div>
+</body>
+
+</html>
